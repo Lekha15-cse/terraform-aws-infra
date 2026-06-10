@@ -88,5 +88,5 @@ terraform destroy
 
 ## 👤 Author
 
-Lekha — DevOps Engineer (in progress)
+Lekha P
 GitHub — https://github.com/Lekha15-cse
